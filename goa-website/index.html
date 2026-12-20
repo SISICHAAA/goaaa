@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOA Enterprises</title>
+  <meta name="claude:search" content="A dark, minimal multi-page company website for GOA Enterprises with five divisions: cars, jets, phones, bikes and special forces. Visitors pick a division from a numbered list, then see a large photo, an about section, model cards with spec lists and a video. Near-black background with one green accent, like a product spec sheet or brand brochure site.">
+  <meta name="description" content="GOA Enterprises: cars, jets, phones, bikes and special forces.">
+  <link rel="preload" href="fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="auth.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER (same on every page) -->
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span>GOA</span> Enterprises</a>
+      <nav class="nav">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="car.html">Cars</a>
+        <a href="jets.html">Jets</a>
+        <a href="phones.html">Phones</a>
+        <a href="bike.html">Bikes</a>
+        <a href="specnaz.html">Special Forces</a>
+        <a href="login.html" id="account-link" class="account-link">Log in</a>
+        <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <img src="images/home-hero.webp" alt="" width="1600" height="1143" fetchpriority="high">
+      <div class="hero-text wrap">
+        <p class="eyebrow">Since 2026</p>
+        <h1>GOA Enterprises</h1>
+        <p class="tagline">Cars · Jets · Phones · Bikes · Special Forces</p>
+      </div>
+    </section>
+
+    <!-- DIVISIONS LIST -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Our Divisions</h2>
+
+        <ol class="divisions">
+          <li>
+            <a class="division" href="car.html">
+              <img src="images/car-velocity-s.webp" alt="" width="800" height="576" loading="lazy">
+              <div>
+                <p class="eyebrow">01</p>
+                <h3>Cars</h3>
+                <p>Information about modern cars, electric vehicles, and luxury models.</p>
+              </div>
+              <span class="arrow">→</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="division" href="jets.html">
+              <img src="images/jet-phantom-x.webp" alt="" width="800" height="533" loading="lazy">
+              <div>
+                <p class="eyebrow">02</p>
+                <h3>Jets</h3>
+                <p>GOA special made fighter jets, durability and speed.</p>
+              </div>
+              <span class="arrow">→</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="division" href="phones.html">
+              <img src="images/phone-matrix.webp" alt="" width="800" height="576" loading="lazy">
+              <div>
+                <p class="eyebrow">03</p>
+                <h3>Phones</h3>
+                <p>Latest smartphones, features, cameras, and technology updates.</p>
+              </div>
+              <span class="arrow">→</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="division" href="bike.html">
+              <img src="images/bike-xtreme-800.webp" alt="" width="800" height="576" loading="lazy">
+              <div>
+                <p class="eyebrow">04</p>
+                <h3>Bikes</h3>
+                <p>Details about bikes, mileage, speed, and new bike designs.</p>
+              </div>
+              <span class="arrow">→</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="division" href="specnaz.html">
+              <img src="images/forces-unit.webp" alt="" width="800" height="788" loading="lazy">
+              <div>
+                <p class="eyebrow">05</p>
+                <h3>Special Forces</h3>
+                <p>Elite special forces, their training, weapons, and missions.</p>
+              </div>
+              <span class="arrow">→</span>
+            </a>
+          </li>
+        </ol>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (same on every page) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 GOA Enterprises</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>

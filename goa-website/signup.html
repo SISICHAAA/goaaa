@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up · GOA Enterprises</title>
+  <meta name="description" content="Create your GOA Enterprises account.">
+  <link rel="preload" href="fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="auth.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER (same on every page) -->
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span>GOA</span> Enterprises</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="car.html">Cars</a>
+        <a href="jets.html">Jets</a>
+        <a href="phones.html">Phones</a>
+        <a href="bike.html">Bikes</a>
+        <a href="specnaz.html">Special Forces</a>
+        <a href="login.html" id="account-link" class="account-link">Log in</a>
+        <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- SIGN UP: photo left, form right -->
+    <section class="auth">
+      <img class="auth-photo" src="images/home-hero.webp" alt="" width="1600" height="1143" fetchpriority="high">
+
+      <div class="auth-panel">
+        <h1>Create account</h1>
+        <p class="auth-intro">Join GOA Enterprises.</p>
+
+        <!-- auth.js handles this form (section 3) -->
+        <form id="signup-form" class="form">
+          <label for="signup-name">Name</label>
+          <input id="signup-name" type="text" autocomplete="name" required>
+
+          <label for="signup-email">Email</label>
+          <input id="signup-email" type="email" autocomplete="email" required>
+
+          <label for="signup-password">Password (at least 6 characters)</label>
+          <input id="signup-password" type="password" autocomplete="new-password" minlength="6" required>
+
+          <label for="signup-confirm">Repeat password</label>
+          <input id="signup-confirm" type="password" autocomplete="new-password" minlength="6" required>
+
+          <p class="form-message" role="alert"></p>
+          <button type="submit" class="button">Sign up</button>
+        </form>
+
+        <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+        <p class="auth-fineprint">Demo login: your account is saved only in this browser.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (same on every page) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 GOA Enterprises</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Only for the Claude preview: puts typed text back if the preview reloads (never passwords). Safe to delete. -->
+  <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

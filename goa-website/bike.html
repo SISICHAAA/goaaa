@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOA Bikes · GOA Enterprises</title>
+  <meta name="description" content="GOA Bikes: high-performance motorcycles for speed lovers, commuters and adventure riders.">
+  <link rel="preload" href="fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="auth.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER (same on every page) -->
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span>GOA</span> Enterprises</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="car.html">Cars</a>
+        <a href="jets.html">Jets</a>
+        <a href="phones.html">Phones</a>
+        <a href="bike.html" aria-current="page">Bikes</a>
+        <a href="specnaz.html">Special Forces</a>
+        <a href="login.html" id="account-link" class="account-link">Log in</a>
+        <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <img src="images/bikes-hero.webp" alt="" width="1200" height="864" fetchpriority="high">
+      <div class="hero-text wrap">
+        <p class="eyebrow">Division 04 · GOA Bikes</p>
+        <h1>Premium Bikes for Every Rider</h1>
+        <p class="tagline">Power · Speed · Reliability</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section">
+      <div class="wrap about">
+        <h2 class="section-title">About GOA Bikes</h2>
+        <div>
+          <p>GOA Bikes specializes in high-performance motorcycles designed for speed lovers, daily commuters, and adventure riders.</p>
+          <p>Since 2026, we focus on durability, modern design, and cutting-edge engineering to deliver bikes that perform flawlessly on every road.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODELS: copy one <article class="card"> to add another model.
+         Price is written twice: in <p class="price"> AND in data-price. -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Our Bikes</h2>
+
+        <div class="cards">
+          <article class="card">
+            <img src="images/bike-rider-250.webp" alt="GOA Rider 250 scooter" width="800" height="576" loading="lazy">
+            <div class="card-body">
+              <h3>GOA Rider 250</h3>
+              <ul class="specs">
+                <li><span>Engine</span> 250 cc</li>
+                <li><span>Top speed</span> 140 km/h</li>
+                <li><span>Mileage</span> 35 km/l</li>
+                <li><span>Weight</span> 160 kg</li>
+              </ul>
+            </div>
+            <div class="card-buy">
+              <p class="price">$3,499</p>
+              <button class="add-to-cart" data-name="GOA Rider 250" data-price="3499" data-image="images/bike-rider-250.webp">Add to cart</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/bike-street-400.webp" alt="GOA Street 400 cruiser" width="800" height="576" loading="lazy">
+            <div class="card-body">
+              <h3>GOA Street 400</h3>
+              <ul class="specs">
+                <li><span>Engine</span> 400 cc</li>
+                <li><span>Top speed</span> 170 km/h</li>
+                <li><span>Mileage</span> 28 km/l</li>
+                <li><span>Weight</span> 175 kg</li>
+              </ul>
+            </div>
+            <div class="card-buy">
+              <p class="price">$6,999</p>
+              <button class="add-to-cart" data-name="GOA Street 400" data-price="6999" data-image="images/bike-street-400.webp">Add to cart</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/bike-xtreme-800.webp" alt="GOA Xtreme 800 sport bike" width="800" height="576" loading="lazy">
+            <div class="card-body">
+              <h3>GOA Xtreme 800</h3>
+              <ul class="specs">
+                <li><span>Engine</span> 800 cc</li>
+                <li><span>Top speed</span> 230 km/h</li>
+                <li><span>Mileage</span> 18 km/l</li>
+                <li><span>Weight</span> 210 kg</li>
+              </ul>
+            </div>
+            <div class="card-buy">
+              <p class="price">$14,999</p>
+              <button class="add-to-cart" data-name="GOA Xtreme 800" data-price="14999" data-image="images/bike-xtreme-800.webp">Add to cart</button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIDEO (with specs on the right) -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">GOA Xtreme 800: Ride Experience</h2>
+
+        <div class="video">
+          <video controls playsinline preload="none" poster="images/bikes-poster.webp" width="640" height="480">
+            <source src="videos/bikes.mp4" type="video/mp4">
+          </video>
+          <div>
+            <h3>Specs</h3>
+            <ul class="specs">
+              <li><span>Engine</span> 800 cc</li>
+              <li><span>Top speed</span> 230 km/h</li>
+              <li><span>Safety</span> ABS &amp; Traction Control</li>
+              <li><span>Racing mode</span> Enabled</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (same on every page) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 GOA Enterprises</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOA Phones · GOA Enterprises</title>
+  <meta name="description" content="GOA Phones: premium, secure smartphones for business.">
+  <link rel="preload" href="fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="auth.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER (same on every page) -->
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span>GOA</span> Enterprises</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="car.html">Cars</a>
+        <a href="jets.html">Jets</a>
+        <a href="phones.html" aria-current="page">Phones</a>
+        <a href="bike.html">Bikes</a>
+        <a href="specnaz.html">Special Forces</a>
+        <a href="login.html" id="account-link" class="account-link">Log in</a>
+        <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <img src="images/phones-hero.webp" alt="" width="1600" height="853" fetchpriority="high">
+      <div class="hero-text wrap">
+        <p class="eyebrow">Division 03 · GOA Phones</p>
+        <h1>Premium Smartphones for Business</h1>
+        <p class="tagline">Quality · Performance</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section">
+      <div class="wrap about">
+        <h2 class="section-title">About GOA Phones</h2>
+        <div>
+          <p>GOA Phones delivers modern and reliable mobile devices for businesses and individuals who value performance and durability. Since 2026, we have focused on innovation, quality, and customer satisfaction.</p>
+          <p>We offer smartphones with advanced features, fast performance, and long-lasting batteries. Our goal is to provide secure, user-friendly devices backed by excellent support, ensuring a seamless mobile experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODELS: copy one <article class="card"> to add another model.
+         Price is written twice: in <p class="price"> AND in data-price. -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Our Products</h2>
+
+        <div class="cards">
+          <article class="card">
+            <img src="images/phone-cyber.webp" alt="GOA Cyber smartphone" width="800" height="576" loading="lazy">
+            <div class="card-body">
+              <h3>GOA Cyber</h3>
+              <ul class="specs">
+                <li><span>Screen</span> 6.10 in</li>
+                <li><span>Refresh rate</span> 120 Hz</li>
+                <li><span>Storage</span> 256 GB</li>
+                <li><span>RAM</span> 8 GB</li>
+              </ul>
+            </div>
+            <div class="card-buy">
+              <p class="price">$799</p>
+              <button class="add-to-cart" data-name="GOA Cyber" data-price="799" data-image="images/phone-cyber.webp">Add to cart</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/phone-edge.webp" alt="GOA Edge smartphone" width="800" height="576" loading="lazy">
+            <div class="card-body">
+              <h3>GOA Edge</h3>
+              <ul class="specs">
+                <li><span>Screen</span> 6.35 in</li>
+                <li><span>Refresh rate</span> 120 Hz</li>
+                <li><span>Storage</span> 512 GB</li>
+                <li><span>RAM</span> 8 GB</li>
+              </ul>
+            </div>
+            <div class="card-buy">
+              <p class="price">$999</p>
+              <button class="add-to-cart" data-name="GOA Edge" data-price="999" data-image="images/phone-edge.webp">Add to cart</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/phone-matrix.webp" alt="GOA Matrix smartphone" width="800" height="576" loading="lazy">
+            <div class="card-body">
+              <h3>GOA Matrix</h3>
+              <ul class="specs">
+                <li><span>Screen</span> 6.90 in</li>
+                <li><span>Refresh rate</span> 120 Hz</li>
+                <li><span>Storage</span> 1 TB</li>
+                <li><span>RAM</span> 8 GB</li>
+              </ul>
+            </div>
+            <div class="card-buy">
+              <p class="price">$1,299</p>
+              <button class="add-to-cart" data-name="GOA Matrix" data-price="1299" data-image="images/phone-matrix.webp">Add to cart</button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIDEO (with specs on the right) -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">GOA Matrix: Latest Version</h2>
+
+        <div class="video">
+          <video controls playsinline preload="none" poster="images/phones-poster.webp" width="640" height="480">
+            <source src="videos/phones.mp4" type="video/mp4">
+          </video>
+          <div>
+            <h3>Specs</h3>
+            <ul class="specs">
+              <li><span>Screen</span> 6.90 in</li>
+              <li><span>Refresh rate</span> 240 Hz</li>
+              <li><span>Storage</span> 2 TB</li>
+              <li><span>RAM</span> 24 GB</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (same on every page) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 GOA Enterprises</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Forces · GOA Enterprises</title>
+  <meta name="description" content="GOA Special Forces Division: the field-testing unit behind GOA technology.">
+  <link rel="preload" href="fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="auth.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER (same on every page) -->
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span>GOA</span> Enterprises</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="car.html">Cars</a>
+        <a href="jets.html">Jets</a>
+        <a href="phones.html">Phones</a>
+        <a href="bike.html">Bikes</a>
+        <a href="specnaz.html" aria-current="page">Special Forces</a>
+        <a href="login.html" id="account-link" class="account-link">Log in</a>
+        <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <img src="images/forces-hero.webp" alt="" width="1600" height="833" fetchpriority="high">
+      <div class="hero-text wrap">
+        <p class="eyebrow">Division 05 · GSFD</p>
+        <h1>Elite Special Forces Division</h1>
+        <p class="tagline">Strength · Discipline · Precision</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section">
+      <div class="wrap about">
+        <h2 class="section-title">About GSFD</h2>
+        <div>
+          <p>GOA Enterprises founded its Special Forces Division (GSFD) to test cutting-edge technology in real-world conditions. Recruited from elite engineers, pilots, and operatives, the unit used GOA-developed vehicles, smart firearms, and neural-linked communication gear in high-risk operations.</p>
+          <p>GSFD was both a field-testing lab and a tactical unit. Every mission refined GOA’s products, from armored vehicles to encrypted smartphones. Operating in secrecy, the division became the company’s proving ground for innovation, inspiring its signature green-and-black stealth technology and advanced combat systems.</p>
+          <blockquote>“The unit that builds the future by surviving it first.”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNITS (copy one <article class="card"> to add another) -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Our Units</h2>
+
+        <div class="cards">
+          <article class="card">
+            <img src="images/forces-unit.webp" alt="GOA special forces unit" width="800" height="788" loading="lazy">
+            <div class="card-body">
+              <h3>Field Unit</h3>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/forces-training.webp" alt="GOA special forces training mission" width="800" height="788" loading="lazy">
+            <div class="card-body">
+              <h3>Training Mission</h3>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Raiding and Capturing a Crime Lord</h2>
+
+        <div class="video">
+          <video controls playsinline preload="none" poster="images/forces-poster.webp" width="960" height="720">
+            <source src="videos/forces.mp4" type="video/mp4">
+          </video>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (same on every page) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 GOA Enterprises</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOA Motors · GOA Enterprises</title>
+  <meta name="description" content="GOA Motors: high-performance cars built for speed, safety and advanced technology.">
+  <link rel="preload" href="fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="auth.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER (same on every page) -->
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span>GOA</span> Enterprises</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="car.html" aria-current="page">Cars</a>
+        <a href="jets.html">Jets</a>
+        <a href="phones.html">Phones</a>
+        <a href="bike.html">Bikes</a>
+        <a href="specnaz.html">Special Forces</a>
+        <a href="login.html" id="account-link" class="account-link">Log in</a>
+        <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <img src="images/cars-hero.webp" alt="" width="1600" height="1067" fetchpriority="high">
+      <div class="hero-text wrap">
+        <p class="eyebrow">Division 01 · GOA Motors</p>
+        <h1>Elite Automotive Engineering</h1>
+        <p class="tagline">Power · Design · Innovation</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section">
+      <div class="wrap about">
+        <h2 class="section-title">About GOA Motors</h2>
+        <div>
+          <p>GOA Motors was created to push the limits of automotive performance and design. Built by elite engineers, designers, and test drivers, the division focuses on developing next-generation vehicles that combine speed, safety, and advanced technology.</p>
+          <p>Every GOA vehicle is tested in extreme environments, from race tracks to urban streets, ensuring precision handling, durability, and efficiency. Smart dashboards, AI-assisted driving systems, and hybrid performance engines define the GOA signature style.</p>
+          <blockquote>“We don’t just build cars. We engineer the future of driving.”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODELS: copy one <article class="card"> to add another model.
+         Price is written twice: in <p class="price"> AND in data-price. -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Our Models</h2>
+
+        <div class="cards">
+          <article class="card">
+            <img src="images/car-velocity-s.webp" alt="GOA Velocity S sports car" width="800" height="576" loading="lazy">
+            <div class="card-body">
+              <h3>GOA Velocity S</h3>
+              <ul class="specs">
+                <li><span>Engine</span> V8 Turbo</li>
+                <li><span>Top speed</span> 320 km/h</li>
+                <li><span>0–100 km/h</span> 3.2 s</li>
+              </ul>
+            </div>
+            <div class="card-buy">
+              <p class="price">$185,000</p>
+              <button class="add-to-cart" data-name="GOA Velocity S" data-price="185000" data-image="images/car-velocity-s.webp">Add to cart</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/car-luxor-gt.webp" alt="GOA Luxor GT luxury car" width="800" height="576" loading="lazy">
+            <div class="card-body">
+              <h3>GOA Luxor GT</h3>
+              <ul class="specs">
+                <li><span>Engine</span> Hybrid V6</li>
+                <li><span>Interior</span> Premium Leather</li>
+                <li><span>Feature</span> AI Assisted Drive</li>
+              </ul>
+            </div>
+            <div class="card-buy">
+              <p class="price">$240,000</p>
+              <button class="add-to-cart" data-name="GOA Luxor GT" data-price="240000" data-image="images/car-luxor-gt.webp">Add to cart</button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Performance Testing &amp; Road Trials</h2>
+
+        <div class="video">
+          <video controls playsinline preload="none" poster="images/cars-poster.webp" width="640" height="480">
+            <source src="videos/cars.mp4" type="video/mp4">
+          </video>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (same on every page) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 GOA Enterprises</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>

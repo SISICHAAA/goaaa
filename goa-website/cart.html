@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your cart · GOA Enterprises</title>
+  <meta name="description" content="Your GOA Enterprises shopping cart.">
+  <link rel="preload" href="fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="auth.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER (same on every page) -->
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span>GOA</span> Enterprises</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="car.html">Cars</a>
+        <a href="jets.html">Jets</a>
+        <a href="phones.html">Phones</a>
+        <a href="bike.html">Bikes</a>
+        <a href="specnaz.html">Special Forces</a>
+        <a href="login.html" id="account-link" class="account-link">Log in</a>
+        <a href="cart.html" class="cart-link" aria-current="page">Cart (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section">
+      <div class="wrap">
+        <h1 class="section-title">Your cart</h1>
+
+        <!-- "Thank you" text after checkout -->
+        <p id="order-message" class="order-message" role="status"></p>
+
+        <!-- Shown when the cart is empty -->
+        <div id="cart-empty" class="cart-empty">
+          <p>Your cart is empty.</p>
+          <a href="index.html">Browse our divisions →</a>
+        </div>
+
+        <!-- Shown when the cart has items -->
+        <div id="cart-full" class="cart" hidden>
+
+          <!-- cart.js fills this list using the template below -->
+          <ul id="cart-list" class="cart-list"></ul>
+
+          <aside class="summary">
+            <h2>Summary</h2>
+            <p class="summary-row"><span>Items</span> <span id="cart-items">0</span></p>
+            <p class="summary-row summary-total"><span>Total</span> <span id="cart-total">$0</span></p>
+
+            <button id="checkout" class="button">Checkout</button>
+            <p id="checkout-message" class="checkout-message" role="alert"></p>
+            <button id="clear-cart" class="text-button">Clear cart</button>
+            <p class="auth-fineprint">Demo shop: no payment is taken.</p>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ONE CART ROW: cart.js copies this for every product in the cart -->
+  <template id="cart-row">
+    <li class="cart-item">
+      <img alt="" width="96" height="72">
+      <div class="cart-info">
+        <h3 class="cart-name"></h3>
+        <p class="cart-price"></p>
+      </div>
+      <div class="qty">
+        <button class="qty-minus" aria-label="One less">−</button>
+        <span class="qty-number"></span>
+        <button class="qty-plus" aria-label="One more">+</button>
+      </div>
+      <p class="cart-line-total"></p>
+      <button class="cart-remove">Remove</button>
+    </li>
+  </template>
+
+  <!-- FOOTER (same on every page) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 GOA Enterprises</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
