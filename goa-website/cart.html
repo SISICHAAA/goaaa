@@ -12,7 +12,6 @@
 </head>
 <body>
 
-  <!-- HEADER (same on every page) -->
   <header class="site-header" id="top">
     <div class="wrap">
       <a class="logo" href="index.html"><span>GOA</span> Enterprises</a>
@@ -35,19 +34,15 @@
       <div class="wrap">
         <h1 class="section-title">Your cart</h1>
 
-        <!-- "Thank you" text after checkout -->
         <p id="order-message" class="order-message" role="status"></p>
 
-        <!-- Shown when the cart is empty -->
         <div id="cart-empty" class="cart-empty">
           <p>Your cart is empty.</p>
           <a href="index.html">Browse our divisions →</a>
         </div>
 
-        <!-- Shown when the cart has items -->
         <div id="cart-full" class="cart" hidden>
 
-          <!-- cart.js fills this list using the template below -->
           <ul id="cart-list" class="cart-list"></ul>
 
           <aside class="summary">
@@ -67,7 +62,6 @@
 
   </main>
 
-  <!-- ONE CART ROW: cart.js copies this for every product in the cart -->
   <template id="cart-row">
     <li class="cart-item">
       <img alt="" width="96" height="72">
@@ -85,7 +79,6 @@
     </li>
   </template>
 
-  <!-- FOOTER (same on every page) -->
   <footer class="site-footer">
     <div class="wrap">
       <p>© 2026 GOA Enterprises</p>

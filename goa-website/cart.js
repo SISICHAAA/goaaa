@@ -1,22 +1,4 @@
-/* =========================================================
-   GOA ENTERPRISES: SHOPPING CART (saved in localStorage)
-   ---------------------------------------------------------
-   How it works:
-   - Every "Add to cart" button carries its product's details:
-       data-name="GOA Edge"  data-price="999"  data-image="images/phone-edge.webp"
-   - The cart is saved in the browser under the key "goaCart"
-     as a list:  [{ name, price, image, qty }]
-   - The header shows how many items are in the cart.
-   - cart.html shows the items, the total and a Checkout button.
 
-   This file is loaded on every page, AFTER auth.js
-   (it uses getCurrentUser() from auth.js at checkout).
-   ========================================================= */
-
-
-/* ---------- 1. Reading + saving the cart ---------- */
-
-// Returns the cart list (or an empty list)
 function getCart() {
   try {
     return JSON.parse(localStorage.getItem("goaCart")) || [];
@@ -25,7 +7,6 @@ function getCart() {
   }
 }
 
-// Saves the cart list and updates the number in the header
 function saveCart(cart) {
   try {
     localStorage.setItem("goaCart", JSON.stringify(cart));
@@ -35,13 +16,11 @@ function saveCart(cart) {
   updateCartCount();
 }
 
-// 185000  →  "$185,000"   (change "$" here to use another currency)
 function formatPrice(number) {
   return "$" + number.toLocaleString("en-US");
 }
 
 
-/* ---------- 2. Header: "Cart (3)" ---------- */
 
 function updateCartCount() {
   const count = document.getElementById("cart-count");
@@ -53,7 +32,6 @@ function updateCartCount() {
 }
 
 
-/* ---------- 3. "Add to cart" buttons (product pages) ---------- */
 
 function setUpAddButtons() {
   document.querySelectorAll(".add-to-cart").forEach(button => {
@@ -63,9 +41,9 @@ function setUpAddButtons() {
       const item = cart.find(item => item.name === name);
 
       if (item) {
-        item.qty += 1;               // already in the cart: one more
+        item.qty += 1;               
       } else {
-        cart.push({                  // not in the cart yet: add it
+        cart.push({                  
           name: name,
           price: Number(button.dataset.price),
           image: button.dataset.image,
@@ -74,7 +52,6 @@ function setUpAddButtons() {
       }
       saveCart(cart);
 
-      // Show "Added ✓" for a moment
       button.textContent = "Added ✓";
       button.classList.add("added");
       setTimeout(() => {
@@ -86,15 +63,12 @@ function setUpAddButtons() {
 }
 
 
-/* ---------- 4. The cart page (cart.html) ---------- */
-
-// Draws every item in the cart, plus the total
 function renderCart() {
   const list = document.getElementById("cart-list");
-  const template = document.getElementById("cart-row");   // one row's HTML, in cart.html
+  const template = document.getElementById("cart-row");   
   const cart = getCart();
 
-  list.innerHTML = "";   // start with an empty list
+  list.innerHTML = "";   
   let items = 0;
   let total = 0;
 
@@ -119,12 +93,10 @@ function renderCart() {
   document.getElementById("cart-items").textContent = items;
   document.getElementById("cart-total").textContent = formatPrice(total);
 
-  // Show "Your cart is empty" OR the cart, never both
   document.getElementById("cart-empty").hidden = cart.length > 0;
   document.getElementById("cart-full").hidden = cart.length === 0;
 }
 
-// +1 or -1 of a product. At 0 it leaves the cart.
 function changeQty(name, change) {
   const cart = getCart();
   const item = cart.find(item => item.name === name);
@@ -136,10 +108,10 @@ function changeQty(name, change) {
 
 function setUpCartPage() {
   const checkout = document.getElementById("checkout");
-  if (!checkout) return;   // this is not the cart page
+  if (!checkout) return;   
 
   checkout.addEventListener("click", () => {
-    const user = getCurrentUser();   // from auth.js
+    const user = getCurrentUser();   
 
     if (!user) {
       document.getElementById("checkout-message").innerHTML =
@@ -147,7 +119,7 @@ function setUpCartPage() {
       return;
     }
 
-    saveCart([]);   // empty the cart
+    saveCart([]);  
     renderCart();
     document.getElementById("order-message").textContent =
       "Thank you, " + user.name + "! Your order is placed.";
@@ -162,7 +134,6 @@ function setUpCartPage() {
 }
 
 
-/* ---------- 5. Start ---------- */
 updateCartCount();
 setUpAddButtons();
 setUpCartPage();
